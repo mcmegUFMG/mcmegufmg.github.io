@@ -63,6 +63,10 @@
                   "text": "verifique via bot no Telegram antes de iniciar simulações pesadas."
                 },
                 {
+                  "lead": "Overleaf (Silico):",
+                  "text": "para compartilhar um projeto, clique em **Share** → **Turn on link sharing**, copie o link editável (**`Anyone with this link can edit this project`**) e envie por WhatsApp ou e-mail."
+                },
+                {
                   "lead": "Uso de IA:",
                   "text": "aproveite ferramentas de IA para otimizar tarefas manuais, mas **sempre faça dupla checagem** e **declare como foi utilizada** (à orientação e em papers, dissertações e teses)."
                 },
@@ -121,6 +125,10 @@
                 {
                   "lead": "Avaliação e comunicação externa:",
                   "text": "entregue o `.docx` e o LaTeX para avaliação antes do envio e nunca responda diretamente a *journals*, editores ou colaboradores sem conversar com a orientadora e obter autorização prévia."
+                },
+                {
+                  "lead": "Agradecimentos (Acknowledgments):",
+                  "text": "inclua o texto padrão do grupo em inglês reconhecendo as agências de fomento (FAPEMIG, CNPq, CAPES), a infraestrutura computacional (LCR-UERJ/RJ, LNCC / SDumont / SINAPAD) e o MCMEG."
                 }
               ]
             }
@@ -214,6 +222,10 @@
                   "text": "check current load via the Telegram bot before starting heavy runs."
                 },
                 {
+                  "lead": "Overleaf (Silico):",
+                  "text": "to share a project, click **Share** → **Turn on link sharing**, copy the editable link (**`Anyone with this link can edit this project`**), and send it via WhatsApp or e-mail."
+                },
+                {
                   "lead": "AI tools:",
                   "text": "use AI to speed up manual tasks, but **always double-check** outputs and **declare how AI was used** (to your advisor and in papers, dissertations, and theses)."
                 },
@@ -272,6 +284,10 @@
                 {
                   "lead": "Advisor review & external contact:",
                   "text": "submit both `.docx` and LaTeX for review before sending and never reply directly to journals, editors, or collaborators without discussing with your advisor and obtaining prior authorization."
+                },
+                {
+                  "lead": "Acknowledgments:",
+                  "text": "use the group's standardized English acknowledgments text covering funding agencies (FAPEMIG, CNPq, CAPES), computing infrastructure (LCR-UERJ/RJ, LNCC / SDumont / SINAPAD), and MCMEG."
                 }
               ]
             }

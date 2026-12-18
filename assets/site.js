@@ -912,6 +912,67 @@
           card.appendChild(ul);
         }
 
+        if (sec.copyBlock) {
+          const lines = Array.isArray(sec.copyBlock) ? sec.copyBlock : [String(sec.copyBlock)];
+          const fullText = lines.join('\n\n');
+          const box = document.createElement('div');
+          box.className = 'board-copy-box';
+
+          const toolbar = document.createElement('div');
+          toolbar.className = 'board-copy-toolbar';
+
+          const label = document.createElement('span');
+          label.className = 'board-copy-label';
+          label.textContent = activeLang === 'en' ? 'Standard Text (EN)' : 'Texto padrão (EN)';
+
+          const copyBtn = document.createElement('button');
+          copyBtn.type = 'button';
+          copyBtn.className = 'board-copy-btn';
+          const defaultLabel = activeLang === 'en' ? 'Copy text' : 'Copiar texto';
+          const copiedLabel = activeLang === 'en' ? 'Copied!' : 'Copiado!';
+          copyBtn.textContent = defaultLabel;
+
+          copyBtn.addEventListener('click', async () => {
+            try {
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                await navigator.clipboard.writeText(fullText);
+              } else {
+                const ta = document.createElement('textarea');
+                ta.value = fullText;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+              }
+              copyBtn.textContent = copiedLabel;
+              copyBtn.classList.add('is-copied');
+              window.setTimeout(() => {
+                copyBtn.textContent = defaultLabel;
+                copyBtn.classList.remove('is-copied');
+              }, 2000);
+            } catch {
+              copyBtn.textContent = activeLang === 'en' ? 'Copy failed' : 'Erro ao copiar';
+            }
+          });
+
+          toolbar.appendChild(label);
+          toolbar.appendChild(copyBtn);
+          box.appendChild(toolbar);
+
+          const textWrap = document.createElement('div');
+          textWrap.className = 'board-copy-content';
+          lines.forEach((line) => {
+            const p = document.createElement('p');
+            p.textContent = line;
+            textWrap.appendChild(p);
+          });
+          box.appendChild(textWrap);
+          card.appendChild(box);
+        }
+
         if (sec.note) {
           const note = document.createElement('div');
           note.className = 'board-note';

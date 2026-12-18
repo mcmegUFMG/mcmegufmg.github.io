@@ -2320,6 +2320,73 @@ footer .footer-board-wrap {
   line-height: 1.55;
 }
 
+.board-copy-box {
+  margin-top: 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(12, 11, 8, 0.65);
+  overflow: hidden;
+}
+
+.board-copy-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.55rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  background: rgba(242, 214, 94, 0.06);
+}
+
+.board-copy-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+
+.board-copy-btn {
+  border: 1px solid rgba(242, 214, 94, 0.45);
+  background: rgba(242, 214, 94, 0.12);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.board-copy-btn:hover,
+.board-copy-btn:focus-visible {
+  background: var(--accent);
+  color: #14120e;
+  outline: none;
+}
+
+.board-copy-btn.is-copied {
+  background: #2f855a;
+  border-color: #2f855a;
+  color: #ffffff;
+}
+
+.board-copy-content {
+  padding: 0.9rem 1rem;
+  user-select: text;
+}
+
+.board-section-card .board-copy-content p {
+  margin: 0 0 0.75rem;
+  color: var(--text);
+  font-size: 0.91rem;
+  line-height: 1.65;
+}
+
+.board-section-card .board-copy-content p:last-child {
+  margin-bottom: 0;
+}
+
 .board-lock-box {
   background: rgba(23, 20, 16, 0.92);
   border: 1px solid var(--border);
@@ -2887,6 +2954,38 @@ html.light-mode:not(.high-contrast) .board-section-card code {
 html.light-mode:not(.high-contrast) .board-note {
   border-color: rgba(25, 37, 61, 0.24);
   background: rgba(25, 37, 61, 0.06);
+}
+
+html.light-mode:not(.high-contrast) .board-copy-box {
+  background: #f8fafc;
+  border-color: rgba(25, 37, 61, 0.18);
+}
+
+html.light-mode:not(.high-contrast) .board-copy-toolbar {
+  background: rgba(25, 37, 61, 0.05);
+  border-bottom-color: rgba(25, 37, 61, 0.14);
+}
+
+html.light-mode:not(.high-contrast) .board-copy-label {
+  color: #19253d;
+}
+
+html.light-mode:not(.high-contrast) .board-copy-btn {
+  border-color: rgba(25, 37, 61, 0.35);
+  background: rgba(25, 37, 61, 0.08);
+  color: #19253d;
+}
+
+html.light-mode:not(.high-contrast) .board-copy-btn:hover,
+html.light-mode:not(.high-contrast) .board-copy-btn:focus-visible {
+  background: #19253d;
+  color: #ffffff;
+}
+
+html.light-mode:not(.high-contrast) .board-copy-btn.is-copied {
+  background: #2f855a;
+  border-color: #2f855a;
+  color: #ffffff;
 }
 
 html.light-mode:not(.high-contrast) .board-lock-input {
