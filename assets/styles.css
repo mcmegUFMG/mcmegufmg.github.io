@@ -2808,7 +2808,8 @@ html.light-mode:not(.high-contrast) .lang-badge:not([style*="background"]) {
 }
 
 html.light-mode:not(.high-contrast) #rempto-lang-toggle,
-html.light-mode:not(.high-contrast) #tbi-lang-toggle {
+html.light-mode:not(.high-contrast) #tbi-lang-toggle,
+html.light-mode:not(.high-contrast) .card-lang-toggle {
   background: rgba(25, 37, 61, 0.08) !important;
   color: #19253d !important;
   border-color: rgba(25, 37, 61, 0.32) !important;

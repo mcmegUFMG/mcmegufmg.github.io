@@ -68,58 +68,23 @@
           <a href="projects.html" style="color:var(--muted); text-decoration:none;">← Projects</a> / <span style="color:var(--accent);">REMPTO</span>
         </nav>
 
-        <h2>Projeto REMPTO — Inteligência Artificial aplicada à Oncologia</h2>
-        <h3 style="color:var(--muted); font-weight:400; font-size:1.2rem; margin-top:0.25rem;">
-          REMPTO Project — Artificial Intelligence Applied to Oncology
-        </h3>
+        <h2>REMPTO Project — Artificial Intelligence Applied to Oncology</h2>
 
         <div class="project-meta-box">
-          <p><strong>Instituições Parceiras / Partners:</strong> Instituto Mário Penna (Belo Horizonte/MG) & MCMEG — UFMG</p>
-          <p><strong>Início / Start Date:</strong> Outubro de 2025 / October 2025</p>
-          <p><strong>Áreas de Atuação / Focus:</strong> Inteligência Artificial, Aprendizado Profundo (Deep Learning), Redes Neurais Convolucionais (CNNs), Histopatologia e Oncologia</p>
-          <p><strong>Acesso Aberto / Open Data:</strong> Banco de dados histopatológico e modelos computacionais públicos (curadoria de dados do Instituto Mário Penna e banco público do NIH sobre câncer de ovário)</p>
+          <p><strong>Partners:</strong> Instituto Mário Penna (Belo Horizonte, Brazil) &amp; MCMEG — UFMG</p>
+          <p><strong>Start Date:</strong> October 2025</p>
+          <p><strong>Focus Areas:</strong> Artificial Intelligence, Deep Learning, Convolutional Neural Networks (CNNs), Histopathology, and Oncology</p>
+          <p><strong>Open Data:</strong> Public histopathology database and computational models (curated datasets from Instituto Mário Penna and the public NIH ovarian cancer dataset)</p>
         </div>
 
         <div class="grid" style="margin-top:2rem;">
-          <article class="card" style="grid-column: 1 / -1; background: var(--bg-accent, #f9f8f3); border-left: 4px solid var(--accent, #a83232);">
-            <h3 style="margin-top:0;">Portais do Projeto & Acesso aos Dados</h3>
-            <p>
-              Acesse abaixo o banco de dados histopatológico público com visualizador de lâminas e o website oficial da Rede Mineira de Pesquisa Translacional em Oncologia (ReMPTO):
-            </p>
-            <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem;">
-              <a class="btn btn-primary" href="https://rempto-ai.github.io/mcmegUFMG-rempto_database_histopatology/index.html" target="_blank" rel="noopener" style="text-decoration:none;">
-                Acessar Banco de Dados Histopatológico →
-              </a>
-              <a class="btn btn-secondary" href="https://rempto.org.br" target="_blank" rel="noopener" style="text-decoration:none;">
-                Website Oficial ReMPTO (rempto.org.br) →
-              </a>
-            </div>
-          </article>
-        </div>
-
-        <div class="grid" style="margin-top:2rem;">
-          <article class="card" style="grid-column: 1 / -1; background: var(--bg-accent, #1a1611); border-left: 4px solid var(--accent, #f2d65e);">
-            <div style="margin-bottom:0.65rem;">
-              <span class="lang-badge" style="background:#a83232;">Matéria / Press Feature</span>
-              <span class="lang-badge" style="background:#2c5282;">Instituto Mário Penna &amp; MCMEG/UFMG</span>
-            </div>
-            <h3 style="margin-top:0;">Avanço científico: Inteligência Artifical e Medicina Personalizada no combate ao câncer de ovário</h3>
-            <p>
-              Matéria especial publicada pelo <strong>Instituto Mário Penna</strong> destacando a parceria entre o Núcleo de Ensino, Pesquisa e Inovação (NEPI) e o <strong>MCMEG/UFMG</strong> no desenvolvimento de algoritmos de inteligência artificial e patologia digital para analisar lâminas histológicas de câncer de ovário (carcinoma seroso de alto grau), auxiliando na predição de perfis moleculares (como deficiência na recombinação homóloga — HRD) e no direcionamento de terapias personalizadas de forma mais acessível.
-            </p>
-            <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem;">
-              <a class="btn btn-primary" href="https://mariopenna.org.br/avanco-cientifico-inteligencia-artifical-e-medicina-personalizada-no-combate-ao-cancer-de-ovario/" target="_blank" rel="noopener" style="text-decoration:none;">
-                Ler matéria completa no portal Mário Penna →
-              </a>
-            </div>
-          </article>
-
-          <article class="card" id="rempto-about-card" style="grid-column: 1 / -1;">
+          <article class="card" id="rempto-portals-card" style="grid-column: 1 / -1; background: var(--bg-accent, #f9f8f3); border-left: 4px solid var(--accent, #a83232);">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem;">
-              <h4 id="rempto-about-heading" style="margin:0;"><span class="lang-badge">EN</span> About the Project</h4>
+              <h3 class="card-lang-heading" style="margin:0;" data-en="Project Portals &amp; Data Access" data-pt="Portais do Projeto &amp; Acesso aos Dados"><span class="lang-badge">EN</span> Project Portals &amp; Data Access</h3>
               <button
                 type="button"
-                id="rempto-lang-toggle"
+                class="card-lang-toggle"
+                data-lang-toggle
                 aria-label="Toggle language between English and Portuguese"
                 style="background:rgba(242, 214, 94, 0.12); color:var(--accent); border:1px solid rgba(242, 214, 94, 0.45); border-radius:999px; padding:0.4rem 0.95rem; font-size:0.88rem; font-weight:600; cursor:pointer; transition:background 0.2s ease, color 0.2s ease;"
               >
@@ -127,7 +92,95 @@
               </button>
             </div>
 
-            <div id="rempto-content-en">
+            <div class="lang-content-en">
+              <p>
+                Access the public histopathology database with slide viewer and the official website of the Minas Gerais Translational Oncology Research Network (ReMPTO):
+              </p>
+              <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem;">
+                <a class="btn btn-primary" href="https://rempto-ai.github.io/mcmegUFMG-rempto_database_histopatology/index.html" target="_blank" rel="noopener" style="text-decoration:none;">
+                  Access Histopathology Database →
+                </a>
+                <a class="btn btn-secondary" href="https://rempto.org.br" target="_blank" rel="noopener" style="text-decoration:none;">
+                  Official ReMPTO Website (rempto.org.br) →
+                </a>
+              </div>
+            </div>
+
+            <div class="lang-content-pt" style="display:none;">
+              <p>
+                Acesse abaixo o banco de dados histopatológico público com visualizador de lâminas e o website oficial da Rede Mineira de Pesquisa Translacional em Oncologia (ReMPTO):
+              </p>
+              <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem;">
+                <a class="btn btn-primary" href="https://rempto-ai.github.io/mcmegUFMG-rempto_database_histopatology/index.html" target="_blank" rel="noopener" style="text-decoration:none;">
+                  Acessar Banco de Dados Histopatológico →
+                </a>
+                <a class="btn btn-secondary" href="https://rempto.org.br" target="_blank" rel="noopener" style="text-decoration:none;">
+                  Website Oficial ReMPTO (rempto.org.br) →
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid" style="margin-top:2rem;">
+          <article class="card" id="rempto-press-card" style="grid-column: 1 / -1; background: var(--bg-accent, #1a1611); border-left: 4px solid var(--accent, #f2d65e);">
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; margin-bottom:0.85rem;">
+              <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                <span class="lang-badge" style="background:#2c5282;">Instituto Mário Penna &amp; MCMEG/UFMG</span>
+                <span class="card-lang-heading" style="font-weight:600; color:var(--text);" data-en="Press Feature" data-pt="Matéria na Imprensa"><span class="lang-badge">EN</span> Press Feature</span>
+              </div>
+              <button
+                type="button"
+                class="card-lang-toggle"
+                data-lang-toggle
+                aria-label="Toggle language between English and Portuguese"
+                style="background:rgba(242, 214, 94, 0.12); color:var(--accent); border:1px solid rgba(242, 214, 94, 0.45); border-radius:999px; padding:0.4rem 0.95rem; font-size:0.88rem; font-weight:600; cursor:pointer; transition:background 0.2s ease, color 0.2s ease;"
+              >
+                🌐 Ver em Português (PT)
+              </button>
+            </div>
+
+            <div class="lang-content-en">
+              <h3 style="margin-top:0;">Scientific Advance: Artificial Intelligence and Personalized Medicine in the Fight Against Ovarian Cancer</h3>
+              <p>
+                Special feature published by <strong>Instituto Mário Penna</strong> highlighting the partnership between the Teaching, Research and Innovation Center (NEPI) and <strong>MCMEG/UFMG</strong> in developing artificial intelligence and digital pathology algorithms to analyze ovarian cancer histological slides (high-grade serous carcinoma), supporting the prediction of molecular profiles (such as homologous recombination deficiency — HRD) and guiding more accessible personalized therapies.
+              </p>
+              <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem;">
+                <a class="btn btn-primary" href="https://mariopenna.org.br/avanco-cientifico-inteligencia-artifical-e-medicina-personalizada-no-combate-ao-cancer-de-ovario/" target="_blank" rel="noopener" style="text-decoration:none;">
+                  Read Full Feature at Instituto Mário Penna Portal →
+                </a>
+              </div>
+            </div>
+
+            <div class="lang-content-pt" style="display:none;">
+              <h3 style="margin-top:0;">Avanço científico: Inteligência Artifical e Medicina Personalizada no combate ao câncer de ovário</h3>
+              <p>
+                Matéria especial publicada pelo <strong>Instituto Mário Penna</strong> destacando a parceria entre o Núcleo de Ensino, Pesquisa e Inovação (NEPI) e o <strong>MCMEG/UFMG</strong> no desenvolvimento de algoritmos de inteligência artificial e patologia digital para analisar lâminas histológicas de câncer de ovário (carcinoma seroso de alto grau), auxiliando na predição de perfis moleculares (como deficiência na recombinação homóloga — HRD) e no direcionamento de terapias personalizadas de forma mais acessível.
+              </p>
+              <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem;">
+                <a class="btn btn-primary" href="https://mariopenna.org.br/avanco-cientifico-inteligencia-artifical-e-medicina-personalizada-no-combate-ao-cancer-de-ovario/" target="_blank" rel="noopener" style="text-decoration:none;">
+                  Ler matéria completa no portal Mário Penna →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" id="rempto-about-card" style="grid-column: 1 / -1;">
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem;">
+              <h4 id="rempto-about-heading" class="card-lang-heading" style="margin:0;" data-en="About the Project" data-pt="Sobre o Projeto"><span class="lang-badge">EN</span> About the Project</h4>
+              <button
+                type="button"
+                id="rempto-lang-toggle"
+                class="card-lang-toggle"
+                data-lang-toggle
+                aria-label="Toggle language between English and Portuguese"
+                style="background:rgba(242, 214, 94, 0.12); color:var(--accent); border:1px solid rgba(242, 214, 94, 0.45); border-radius:999px; padding:0.4rem 0.95rem; font-size:0.88rem; font-weight:600; cursor:pointer; transition:background 0.2s ease, color 0.2s ease;"
+              >
+                🌐 Ver em Português (PT)
+              </button>
+            </div>
+
+            <div id="rempto-content-en" class="lang-content-en">
               <p>
                 This project develops artificial intelligence and deep learning models for oncological data analysis and classification, employing convolutional neural networks and state-of-the-art machine learning techniques.
               </p>
@@ -143,7 +196,7 @@
               </p>
             </div>
 
-            <div id="rempto-content-pt" style="display:none;">
+            <div id="rempto-content-pt" class="lang-content-pt" style="display:none;">
               <p>
                 Este projeto desenvolve modelos de inteligência artificial e aprendizado profundo para análise e classificação de dados em oncologia, utilizando redes neurais convolucionais e técnicas modernas de machine learning.
               </p>
@@ -162,26 +215,32 @@
         </div>
         <script>
           (function () {
-            const btn = document.getElementById('rempto-lang-toggle');
-            const enBox = document.getElementById('rempto-content-en');
-            const ptBox = document.getElementById('rempto-content-pt');
-            const heading = document.getElementById('rempto-about-heading');
-            if (!btn || !enBox || !ptBox || !heading) return;
-            let currentLang = 'en';
-            btn.addEventListener('click', function () {
-              if (currentLang === 'en') {
-                currentLang = 'pt';
-                enBox.style.display = 'none';
-                ptBox.style.display = 'block';
-                heading.innerHTML = '<span class="lang-badge">PT</span> Sobre o Projeto';
-                btn.textContent = '🌐 View in English (EN)';
-              } else {
-                currentLang = 'en';
-                ptBox.style.display = 'none';
-                enBox.style.display = 'block';
-                heading.innerHTML = '<span class="lang-badge">EN</span> About the Project';
-                btn.textContent = '🌐 Ver em Português (PT)';
-              }
+            document.querySelectorAll('[data-lang-toggle]').forEach(function (btn) {
+              const card = btn.closest('article.card');
+              if (!card) return;
+              const enBox = card.querySelector('.lang-content-en');
+              const ptBox = card.querySelector('.lang-content-pt');
+              const heading = card.querySelector('.card-lang-heading');
+              if (!enBox || !ptBox || !heading) return;
+
+              let currentLang = 'en';
+              btn.addEventListener('click', function () {
+                const isSwitchingToPt = currentLang === 'en';
+                currentLang = isSwitchingToPt ? 'pt' : 'en';
+                enBox.style.display = isSwitchingToPt ? 'none' : 'block';
+                ptBox.style.display = isSwitchingToPt ? 'block' : 'none';
+
+                const labelText = isSwitchingToPt
+                  ? (heading.getAttribute('data-pt') || '')
+                  : (heading.getAttribute('data-en') || '');
+                const badge = document.createElement('span');
+                badge.className = 'lang-badge';
+                badge.textContent = isSwitchingToPt ? 'PT' : 'EN';
+                heading.replaceChildren(badge, document.createTextNode(' ' + labelText));
+                btn.textContent = isSwitchingToPt
+                  ? '🌐 View in English (EN)'
+                  : '🌐 Ver em Português (PT)';
+              });
             });
           })();
         </script>
